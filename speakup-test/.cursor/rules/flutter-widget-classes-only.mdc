@@ -1,0 +1,13 @@
+---
+description: Flutter UI только через классы-виджеты, без функций, возвращающих Widget
+globs: lib/**/*.dart
+alwaysApply: false
+---
+
+# Виджеты только как классы
+
+- **Запрещено:** top-level функции и методы вида `Widget foo(...)` / `PreferredSizeWidget buildBar(...)` — любые функции, которые **возвращают** `Widget` (кроме стандартного `Widget build(BuildContext)` у `StatelessWidget` / `State`).
+- **Нужно:** отдельный класс (`StatelessWidget`, `StatefulWidget` и т.д.) с **конструктором** и полями под параметры.
+- **Файлы:** по возможности **один публичный виджет на файл** (например `subpage_app_bar.dart` → класс `SubpageAppBar`).
+
+Исключения не расширять без явного запроса: колбэки вроде `builder:` в `ListView.builder` — это не «ваши» методы-виджеты.
