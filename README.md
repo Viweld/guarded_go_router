@@ -1,4 +1,4 @@
-# SpeakUp — Capability Routing Prototype
+# Capability Routing Prototype
 
 Flutter-прототип функциональности **Capability Routing**: централизованная модель доступов, единый routing-guard, типизированный denial flow и переключение тестовых профилей.
 
