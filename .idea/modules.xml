@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/speakup.iml" filepath="$PROJECT_DIR$/.idea/speakup.iml" />
+      <module fileurl="file://$PROJECT_DIR$/speakup.iml" filepath="$PROJECT_DIR$/speakup.iml" />
     </modules>
   </component>
 </project>
